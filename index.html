@@ -15,27 +15,50 @@
 </head>
 
 <body>
-<main class="wrapper">
-    <section class="left">
+    <main class="auth-wrapper">
+        <section class="form-section">
+            <div class="form-box">
+                <h1> Nova conta</h1>
+                <form method="post">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" name="nome" required placeholder="Nome Completo">
+                    <label for="e-mail">E-mail</label>
+                    <input type="email" id="e-mail" name="e-mail" required placeholder="Digite seu e-mail">
+                    <label for="senha">Crie uma senha</label>
+                    <input type="password" id="senha" nome="senha" minlength="8" required placeholder="Crie uma senha">
+                    <label for="confirmar-senha">Confirme sua senha</label>
+                    <input type="password" id="confirmar-senha" nome="confirmar-senha" minlength="8" required
+                        placeholder="Confirme sua senha">
 
-    </section>
+                    <div class="checkbox">
+                        <input type="checkbox" Id="termos" name="termos" required>
+                        <label for="termos">Concordo com os termos.</label>
+                    </div>
 
-    <section class="right">
+                    <button class="criar-acc" type="submit">Criar conta</button>
+                </form>
+                <p> <strong> Já possui uma conta?</strong> <a href="login.html">Faça login.</a></p>
+
+            </div>
+
+        </section>
+
+        <section class="right">
 
 
 
-    </section>
+        </section>
 
 
 
-</main>
+    </main>
 
 
 
 
 
 
-</div>
+    </div>
 
 </body>
 
